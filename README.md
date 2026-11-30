@@ -37,6 +37,11 @@ Tidak ada biaya langganan, tidak ada potongan per transaksi.
 - **Dashboard Penjualan (Pemilik)** — pantau semua outlet dalam satu layar: total penjualan bersih, jumlah transaksi, grafik garis harian, grafik batang per outlet, dan peringkat outlet — bisa dipilih rentang tanggalnya.
 - **Akun cukup nomor HP** — daftar/masuk hanya pakai No. HP, nama, dan password. Karyawan bergabung memakai **kode undangan** dari pemilik.
 - **Backup unduhan** — pemilik bisa mengunduh seluruh data usaha sebagai satu file ZIP berisi CSV (outlet, produk, karyawan, transaksi, retur, dll).
+- **Stok per Outlet** — stok kini dicatat terpisah per cabang. Produk ditandai **Stock** (dilacak) atau **Nonstock** (bebas dijual). Kasir otomatis **memblokir** transaksi bila stok outlet tidak cukup — stok tidak akan minus.
+- **Stok Produk & Riwayat** — pemilik bisa mengubah stok per outlet dengan alasan wajib (Koreksi Hitung / Rusak-Buang / Hilang / Lainnya); semua perubahan tercatat di riwayat. Karyawan bisa melihat stok outletnya.
+- **BPB (Bukti Penerimaan Barang)** — terima barang dari supplier jadi dokumen resmi: pilih supplier, isi No. Surat, tambah item (scan barcode/klik, kumulatif), stok langsung bertambah, dan supplier **tanda tangan di layar HP**.
+- **Stock Opname (SO)** — opname **Item Tertentu** (checklist) atau **All** satu outlet, hitungan kumulatif + scan barcode, hasil NK/NL/**NKL (NK + NL)** dari harga jual, stok langsung disesuaikan saat SO selesai.
+- **Monitoring SO** — pemilik memantau hasil opname tiap outlet, rekap semua outlet, dan item minus tertinggi.
 
 ## 🔄 Alur Penggunaan
 
@@ -75,6 +80,7 @@ Tidak ada biaya langganan, tidak ada potongan per transaksi.
 
 | Versi | Tanggal | Sorotan |
 |---|---|---|
+| **v2.4.0** | 30 Nov 2026 | Stok per Outlet (prodmast Stock/Nonstock, stok lama bermigrasi ke outlet pertama), Stok Produk + riwayat beralasan, kasir memblokir stok kurang, Kelola Supplier, BPB dengan TTD supplier, Stock Opname (Item Tertentu & All, NKL = NK + NL) + Monitoring SO; backend v2.4 live |
 | **v2.3.0** | 30 Nov 2026 | Rekonsiliasi Kas saat Tutup Shift: Uang Seharusnya (Modal Awal + Tunai NET setelah retur) dibandingkan uang fisik di laci, selisih Pas/Lebih/Kurang, opsi Lewati—Belum Dihitung, kartu Shift Terakhir di Beranda |
 | **v2.2.1** | 30 Nov 2026 | Perbaikan izin & status Bluetooth/WiFi printer (tidak lagi loading terus); format struk kini 2 pilihan |
 | **v2.2.0** | 30 Nov 2026 | Pengaturan Printer (Bluetooth/WiFi, format struk, tes cetak, cetak struk & cetak ulang); menu "Kelola Outlet" |
