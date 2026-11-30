@@ -42,6 +42,7 @@ Tidak ada biaya langganan, tidak ada potongan per transaksi.
 - **BPB (Bukti Penerimaan Barang)** — terima barang dari supplier jadi dokumen resmi: pilih supplier, isi No. Surat, tambah item (scan barcode/klik, kumulatif), stok langsung bertambah, dan supplier **tanda tangan di layar HP**.
 - **Stock Opname (SO)** — opname **Item Tertentu** (checklist) atau **All** satu outlet, hitungan kumulatif + scan barcode, hasil NK/NL/**NKL (NK + NL)** dari harga jual, stok langsung disesuaikan saat SO selesai.
 - **Monitoring SO** — pemilik memantau hasil opname tiap outlet, rekap semua outlet, dan item minus tertinggi.
+- **Untung Hari Ini** — satu angka besar laba hari ini langsung di Beranda (dari margin penjualan, setelah diskon & retur; rincian omzet/modal/transaksi per outlet tinggal ketuk), plus **Rekap WhatsApp** — ringkasan harian siap bagikan ke WhatsApp.
 
 ## 🔄 Alur Penggunaan
 
@@ -80,6 +81,7 @@ Tidak ada biaya langganan, tidak ada potongan per transaksi.
 
 | Versi | Tanggal | Sorotan |
 |---|---|---|
+| **v2.5.0** | 30 Nov 2026 | Satu Angka "Untung Hari Ini" di Beranda + rincian per outlet + Rekap WhatsApp harian (app-saja, backend tetap v2.4) |
 | **v2.4.0** | 30 Nov 2026 | Stok per Outlet (prodmast Stock/Nonstock, stok lama bermigrasi ke outlet pertama), Stok Produk + riwayat beralasan, kasir memblokir stok kurang, Kelola Supplier, BPB dengan TTD supplier, Stock Opname (Item Tertentu & All, NKL = NK + NL) + Monitoring SO; backend v2.4 live |
 | **v2.3.0** | 30 Nov 2026 | Rekonsiliasi Kas saat Tutup Shift: Uang Seharusnya (Modal Awal + Tunai NET setelah retur) dibandingkan uang fisik di laci, selisih Pas/Lebih/Kurang, opsi Lewati—Belum Dihitung, kartu Shift Terakhir di Beranda |
 | **v2.2.1** | 30 Nov 2026 | Perbaikan izin & status Bluetooth/WiFi printer (tidak lagi loading terus); format struk kini 2 pilihan |
