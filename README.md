@@ -75,6 +75,7 @@ Tidak ada biaya langganan, tidak ada potongan per transaksi.
 
 | Versi | Tanggal | Sorotan |
 |---|---|---|
+| **v2.3.0** | 30 Nov 2026 | Rekonsiliasi Kas saat Tutup Shift: Uang Seharusnya (Modal Awal + Tunai NET setelah retur) dibandingkan uang fisik di laci, selisih Pas/Lebih/Kurang, opsi Lewati—Belum Dihitung, kartu Shift Terakhir di Beranda |
 | **v2.2.1** | 30 Nov 2026 | Perbaikan izin & status Bluetooth/WiFi printer (tidak lagi loading terus); format struk kini 2 pilihan |
 | **v2.2.0** | 30 Nov 2026 | Pengaturan Printer (Bluetooth/WiFi, format struk, tes cetak, cetak struk & cetak ulang); menu "Kelola Outlet" |
 | **v2.1.1** | 30 Nov 2026 | Perbaikan tampilan kartu Outlet |
