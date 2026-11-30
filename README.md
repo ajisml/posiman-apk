@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.webp" alt="Logo Posiman" width="180">
+  <img src="logo.png" alt="Logo Posiman" width="180">
 </p>
 
 <h1 align="center">Posiman</h1>
