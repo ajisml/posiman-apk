@@ -81,6 +81,7 @@ Tidak ada biaya langganan, tidak ada potongan per transaksi.
 
 | Versi | Tanggal | Sorotan |
 |---|---|---|
+| **v2.5.1** | 4 Des 2026 | Perbaikan izin Bluetooth di Pengaturan Printer: dialog izin "Perangkat di sekitar" kini benar-benar muncul dan status Bluetooth terbaca benar di Android 12+ (sebelumnya bisa terbaca "mati" padahal menyala) |
 | **v2.5.0** | 30 Nov 2026 | Satu Angka "Untung Hari Ini" di Beranda + rincian per outlet + Rekap WhatsApp harian (app-saja, backend tetap v2.4) |
 | **v2.4.0** | 30 Nov 2026 | Stok per Outlet (prodmast Stock/Nonstock, stok lama bermigrasi ke outlet pertama), Stok Produk + riwayat beralasan, kasir memblokir stok kurang, Kelola Supplier, BPB dengan TTD supplier, Stock Opname (Item Tertentu & All, NKL = NK + NL) + Monitoring SO; backend v2.4 live |
 | **v2.3.0** | 30 Nov 2026 | Rekonsiliasi Kas saat Tutup Shift: Uang Seharusnya (Modal Awal + Tunai NET setelah retur) dibandingkan uang fisik di laci, selisih Pas/Lebih/Kurang, opsi Lewati—Belum Dihitung, kartu Shift Terakhir di Beranda |
