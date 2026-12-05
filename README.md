@@ -81,6 +81,7 @@ Tidak ada biaya langganan, tidak ada potongan per transaksi.
 
 | Versi | Tanggal | Sorotan |
 |---|---|---|
+| **v2.9.2** | 5 Des 2026 | Login & daftar pakai email + lupa password via OTP email, Kelola Karyawan (pemilik bisa reset password karyawan), kode undangan terikat outlet, panduan pemilik pertama + tour menu (bisa dilewati), penempatan karyawan wajib outlet asli, kode produk tepat 8 karakter + Generate ngurut dari data tersimpan, tanda tangan supplier BPB diperbaiki, dropdown outlet rapi di semua modal; backend v2.9 live |
 | **v2.5.1** | 4 Des 2026 | Perbaikan izin Bluetooth di Pengaturan Printer: dialog izin "Perangkat di sekitar" kini benar-benar muncul dan status Bluetooth terbaca benar di Android 12+ (sebelumnya bisa terbaca "mati" padahal menyala) |
 | **v2.5.0** | 30 Nov 2026 | Satu Angka "Untung Hari Ini" di Beranda + rincian per outlet + Rekap WhatsApp harian (app-saja, backend tetap v2.4) |
 | **v2.4.0** | 30 Nov 2026 | Stok per Outlet (prodmast Stock/Nonstock, stok lama bermigrasi ke outlet pertama), Stok Produk + riwayat beralasan, kasir memblokir stok kurang, Kelola Supplier, BPB dengan TTD supplier, Stock Opname (Item Tertentu & All, NKL = NK + NL) + Monitoring SO; backend v2.4 live |
